@@ -46,8 +46,8 @@ function lanterns(){
  for(let i=0;i<15;i++){
  let el=document.createElement('button');el.className='lantern';el.setAttribute('aria-label','Взорвать фонарик');el.style.left=7+((i*37+R()*6)%76)+'vw';document.body.append(el)
  const pop=()=>{if(!el.isConnected)return;let r=el.getBoundingClientRect();el.remove();fireworks(r.left+r.width/2,r.top+r.height/2,Math.min(innerWidth*.4,185),0,i%6)}
- el.onpointerdown=e=>{e.preventDefault();pop()};el.onclick=pop
- el.animate([{transform:'translateY(0)',opacity:0},{opacity:1,offset:.12},{transform:'translate('+((Math.random()-.5)*95)+'px,-120dvh) scale(.88)',opacity:.84}],{fill:'both',duration:6400+Math.random()*2100,delay:i*240}).onfinish=()=>el.remove()
+ el.onpointerdown=e=>{e.preventDefault();e.stopPropagation();pop()};el.onclick=pop
+ el.animate([{transform:'translateY(0)',opacity:0},{opacity:1,offset:.12},{transform:'translate('+((Math.random()-.5)*95)+'px,-120dvh) scale(.88)',opacity:.84}],{fill:'both',duration:8000+Math.random()*2100,delay:i*310}).onfinish=()=>el.remove()
  }
 }
 function frost(art,hint){
