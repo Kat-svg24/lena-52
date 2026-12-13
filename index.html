@@ -18,6 +18,19 @@ dialog{background:linear-gradient(150deg,#112e50,#030a1b);border:1px solid #ab8a
 @media(min-width:950px){ol{max-width:none;display:flex;justify-content:center;padding:0 3vw}li{width:20%;padding:8px 1.4vw;display:block;text-align:center;text-wrap:balance}li+li{border-left:1px solid #dcb46f44}em{display:block;text-align:center;margin-bottom:6px}#art{flex-basis:50svh}nav{padding:18px 6vw}}
 @media(max-height:720px){li{padding:3px 0}nav{padding-block:8px}#art{flex-basis:37svh}h1{margin-bottom:5px}}
 #mic{font-size:15px;color:#ffddac;padding:7px 15px}#mic:empty{display:none}#photo{background-color:#071529}body:has(#cover){background:#030916}
+
+#hint,#mic{border:1px solid #ffe3a2;font:16px Georgia;color:#251403;letter-spacing:normal;padding:9px 20px;margin:6px auto 10px;background:linear-gradient(#fff0cc,#e7b76c);box-shadow:0 0 17px #ffc86240,inset 0 1px 1px #fff8;border-radius:32px;min-height:41px}
+#mic{font-size:15px;margin-top:0}#hint:before,#hint:after{content:''}
+#hint:active,.gold:active,#mic:active{transform:scale(.96)}
+.curtain,.curtain.up{display:flex;transform:none;background:none;border:none;pointer-events:none}
+.curtain i{width:50%;height:100%;background:linear-gradient(180deg,#0005,transparent 55%,#0007),repeating-linear-gradient(90deg,#010718,#163051 11%,#061023 19%);border-right:2px solid #c49854;border-bottom:5px double #c49854;transform-origin:left;transition:transform 2.4s cubic-bezier(.44,0,.24,1)}
+.curtain i+i{transform-origin:right;border-left:2px solid #c49854;border-right:none}
+.curtain.up i{transform:scaleX(.085)}
+.frost{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.lantern{position:fixed;bottom:-75px;pointer-events:none;width:36px;height:53px;z-index:10;background:radial-gradient(ellipse at bottom,#fff9bd 5%,#ffa32b 38%,#e36224 78%,#9f4114);border-radius:38% 38% 30% 30%;box-shadow:0 0 18px #ffae3c99,inset 0 0 7px #983408}
+.lantern:after{content:'';position:absolute;bottom:0;left:15%;width:70%;height:11%;border-radius:50%;background:#fff7c0;box-shadow:0 0 8px #fff;border:1px solid #bc6537}
+.toast{width:100%;height:min(32svh,240px);background:url(5.webp) center 12%/cover;border-radius:14px;margin:16px 0}
+@media(max-height:730px){#hint,#mic{font-size:15px;min-height:36px;padding:7px 16px;margin-block:4px}}
 </style>
-<main></main><button id="music" aria-label="Музыка">♫</button><audio id="song" preload="auto"></audio><audio id="voice" src="audio.m4a" preload="auto"></audio><dialog><button id="close" aria-label="Закрыть">×</button><section></section></dialog>
-<script src="card.js"></script></html>
+<main></main><button id="music" aria-label="Музыка">♫</button><audio id="song" src="music.m4a" preload="auto"></audio><audio id="voice" src="audio.m4a" preload="auto"></audio><dialog><button id="close" aria-label="Закрыть">×</button><section></section></dialog>
+<script src="card.js?v=2"></script></html>
