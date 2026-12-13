@@ -31,6 +31,33 @@ dialog{background:linear-gradient(150deg,#112e50,#030a1b);border:1px solid #ab8a
 .lantern:after{content:'';position:absolute;bottom:0;left:15%;width:70%;height:11%;border-radius:50%;background:#fff7c0;box-shadow:0 0 8px #fff;border:1px solid #bc6537}
 .toast{width:100%;height:min(32svh,240px);background:url(5.webp) center 12%/cover;border-radius:14px;margin:16px 0}
 @media(max-height:730px){#hint,#mic{font-size:15px;min-height:36px;padding:7px 16px;margin-block:4px}}
+
+nav .gold{width:clamp(98px,31vw,148px);padding:11px 3px;font-size:clamp(14px,4vw,16px);min-height:43px;box-shadow:0 0 16px #fbc2583b}
+.air{position:fixed;inset:0;pointer-events:none;z-index:22;width:100vw;height:100dvh}
+dialog{overflow:visible;animation:none!important;padding:0;border-color:#bd985e;box-shadow:0 25px 85px #000b}
+section{padding:42px 20px 24px;max-height:90dvh;overflow:auto;border-radius:22px}
+#close{z-index:3}
+section .message,.say{font:italic clamp(24px,6.6vw,34px)/1.23 Georgia;color:#ffdfa4;text-wrap:balance}
+.say{margin:12px auto;width:95%;max-width:760px;animation:show .8s both}
+#letter{width:min(235px,63vw);height:auto;aspect-ratio:1.75;display:grid;place-items:center;isolation:isolate;border-radius:6px;border:1px solid #e8ba6e;background:linear-gradient(32deg,#f8e2bf 49%,#d1a96e 50%,transparent 51%),linear-gradient(-32deg,#f7d8a4 49%,#c29758 50%,#a37445 51%);box-shadow:0 12px 30px #0006,inset 0 0 14px #b58b51;transition:margin .55s}
+#letter:before{background:linear-gradient(180deg,#fbeaCA,#ffefcf 52%,#cf9d5a 65%);z-index:0}
+#letter b{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;padding:0;font:24px/1 Georgia;color:#ffe9b0;background:radial-gradient(circle at 30% 20%,#dd5d63,#94203c 64%,#620c21);border:2px solid #ffce83;box-shadow:inset 0 0 0 3px #8e2132,inset 0 0 0 4px #dda054,0 4px 8px #50271166}
+#letter:after{content:'';position:absolute;inset:6px;border:1px solid #c0894759;border-radius:3px;pointer-events:none}
+#letter.open{margin-top:94px}
+.toast{height:min(38dvh,310px);width:min(100%,36dvh);margin:0 auto 15px;background-size:auto 206%;background-position:49% 14.5%;box-shadow:0 0 0 1px #e7b76c88}
+.lantern{pointer-events:auto;cursor:pointer;width:43px;height:58px;touch-action:manipulation;border:1px solid #ffca79;background:repeating-linear-gradient(90deg,transparent 0 7px,#ffe29344 8px,transparent 9px),radial-gradient(ellipse at bottom,#fffbd4,#ffb746 40%,#db4816 84%,#923308);box-shadow:0 0 24px #ffae3cbb,inset 0 0 10px #d34308}
+.lantern:before{content:'';position:absolute;inset:-9px}
+.lantern:after{height:12%;bottom:1px}
+.sun{background:radial-gradient(#fffef4 25%,#fffad9 59%,#ffda78 70%,transparent 72%)}
+.sun:before{inset:-170%;background:repeating-conic-gradient(#ffdf8522 0deg,transparent 3deg,#fff3bf8a 5deg,transparent 7deg,transparent 17deg,#ffdb8d5c 19deg,transparent 23deg),repeating-conic-gradient(transparent 0deg,#fff9e355 2deg,transparent 4deg,transparent 11deg);filter:blur(3px);mask-image:radial-gradient(black 15%,transparent 69%);animation-duration:85s}
+.sun:after{content:'';position:absolute;inset:-65%;background:radial-gradient(#fffcea 15%,#ffda7166 39%,transparent 70%);animation:glow 2.8s alternate infinite}
+@keyframes glow{to{opacity:.64;scale:1.12}}
+.teaFire{position:absolute;top:7.7%;left:41.8%;width:2.4%;height:3.1%;background:radial-gradient(ellipse at 50% 70%,white,#fffab0 50%,#ffb120 80%);box-shadow:0 0 14px 6px #ffb33699;border-radius:90% 15% 70% 50%;transform-origin:bottom;animation:flick .38s alternate infinite}
+.vapour{position:absolute;width:18%;height:18%;transform:translate(-50%,-100%);overflow:visible;filter:blur(3px);pointer-events:none}
+.vapour path{fill:none;stroke:#fff8e6;stroke-width:6;stroke-linecap:round;animation:steam 3.8s linear infinite;opacity:0}
+.vapour path:nth-child(2){animation-delay:-1.3s}.vapour path:nth-child(3){animation-delay:-2.6s}
+@keyframes steam{0%{transform:translateY(20px)}30%{opacity:.56}70%{opacity:.24}100%{opacity:0;transform:translate(12px,-38px)}}
+@media(max-height:730px){.say{font-size:22px}#letter.open{margin-top:86px}section{padding:34px 16px 18px}}
 </style>
 <main></main><button id="music" aria-label="Музыка">♫</button><audio id="song" src="music.m4a" preload="auto"></audio><audio id="voice" src="audio.m4a" preload="auto"></audio><dialog><button id="close" aria-label="Закрыть">×</button><section></section></dialog>
-<script src="card.js?v=2"></script></html>
+<script src="card.js?v=3"></script></html>
