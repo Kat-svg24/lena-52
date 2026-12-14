@@ -72,6 +72,26 @@ nav button,#hint,#music{position:relative;z-index:15}#music{position:fixed}nav b
 #next:disabled{opacity:.7}
 section .cheers{font-size:32px}
 @media(max-height:700px){.stageSlot{height:82px}.stageText{font-size:18px}}
+
+.vapour{opacity:.48;filter:blur(4px)}
+section .toast{position:relative;background:radial-gradient(ellipse,#ad794638,transparent 70%);width:100%;height:min(32dvh,233px);box-shadow:none;margin:0 auto 10px;pointer-events:none}
+.pair{width:100%;height:100%;filter:drop-shadow(0 0 11px #ffd27639);animation:pour .7s .78s both}
+.pair g g{animation:meet 1.15s 1.33s both}
+@keyframes pour{from{opacity:0;transform:translateY(22px) scale(.8)}}
+@keyframes meet{0%,100%{transform:rotate(0)}40%,44%{transform:rotate(var(--angle))}65%{transform:rotate(calc(var(--angle) * .55))}}
+.toast i,.neck{position:absolute;left:50%;top:67%;display:block}
+.neck{width:36px;height:85px;margin-left:-18px;border-radius:4px 4px 14px 14px;background:linear-gradient(90deg,#73501e,#ffe492,#ab702a,#ffd778,#825220);border-top:7px double #533a17;border-bottom:19px solid #16372c;animation:bottle 1s both}
+@keyframes bottle{0%,100%{opacity:0;transform:translateY(30px)}25%,60%{opacity:1;transform:none}}
+.cork{width:26px;height:37px;margin:-33px 0 0 -13px;background:repeating-linear-gradient(15deg,transparent 0 4px,#5d301844 5px),linear-gradient(90deg,#ac632c,#ffe4a0,#b87636);border-radius:8px;animation:popTea 1.02s both}
+.cork:before{content:'';position:absolute;inset:0 -6px 40%;border-radius:10px 10px 5px 5px;background:inherit}
+@keyframes popTea{0%{opacity:0;transform:translateY(30px)}25%,34%{opacity:1;transform:none}70%{opacity:1;transform:translate(33px,-165px) rotate(200deg)}100%{opacity:0;transform:translate(67px,-42vh) rotate(380deg)}}
+.fizz,.drop{opacity:0;border-radius:50%;background:radial-gradient(circle at 30% 23%,white 4%,#ffe48a55 19%,transparent 55%,#fff5cd99);border:1px solid #ffe7a493}
+.toast .drop{background:linear-gradient(#fff7df,#fdb638);box-shadow:0 0 5px #ffe4a386}
+section .cheers{font-size:clamp(18px,min(5.65vw,3.55dvh),26px);margin:0 auto 16px}
+.cheers>*{display:block;animation:pour .48s .9s both}
+.cheers span+span{color:#fff3dd;font-size:.88em;margin:12px auto;animation-delay:1.55s}
+.cheers strong{font-size:1.44em;font-weight:400;animation-delay:2.22s}
+@media(prefers-reduced-motion:reduce){.toast *,.cheers>*{animation:none!important}.neck,.cork{display:none!important}}
 </style>
 <main></main><button id="music" aria-label="Музыка">♫</button><audio id="song" src="music.m4a" preload="auto"></audio><dialog><button id="close" aria-label="Закрыть">×</button><section></section></dialog>
-<script src="card.js?v=6"></script></html>
+<script src="card.js?v=7"></script></html>
