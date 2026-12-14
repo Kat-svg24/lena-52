@@ -189,6 +189,45 @@ function burst(el,type,x=.5,y=.52){
  else{g.font='19px Georgia';g.fillText('✦',0,0)}
  })
  }}
+const stones=[
+ [97,376,'#ff1541','#910018','#ff8a9e'],
+ [194,336,'#e4f6ff','#789cc7','#ffffff'],
+ [304,318,'#13ee9e','#00764c','#9cffe0'],
+ [408,334,'#ff78bb','#c62372','#ffcee1'],
+ [506,378,'#ffcb43','#b96a00','#fff2ab']
+]
+function shine(pic,event){
+ const rect=pic.getBoundingClientRect(),size=rect.width/600
+ let pick=-1,nearest=75
+ if(event.currentTarget.id==='art'&&event.detail){
+ const X=(event.clientX-rect.left)/size,Y=(event.clientY-rect.top)/size
+ stones.forEach(([x,y],i)=>{let d=Math.hypot(X-x,Y-y);if(d<nearest){nearest=d;pick=i}})
+ }
+ stones.forEach(([x,y,color,dark,light],i)=>{
+ if(pick!==-1&&pick!==i)return
+ let a=rect.left+x*size,b=rect.top+y*size,delay=pick===-1?i*95:0
+ run(650,delay,(g,u)=>{g.globalCompositeOperation='lighter';g.globalAlpha=(1-u)*.85;halo(g,a,b,(48+55*u)*size,color)})
+ for(let j=0;j<(pick===-1?27:74);j++){
+ let angle=R()*tau,dist=(.25+R()*.75)*Math.min(190,rect.width*.47),dx=Math.cos(angle)*dist,dy=Math.sin(angle)*dist*.77-100,spin=R()*7,rad=2+R()*5
+ run(950+R()*950,delay+R()*200,(g,u)=>{
+ const t=1-(1-u)**3
+ g.translate(a+t*dx,b+t*dy+u*u*174)
+ g.globalAlpha=Math.min(1,u*19,(1-u)*3)
+ g.rotate(spin+u*(j%2?5:-5));g.scale(rad,rad)
+ if(j%3){
+ g.fillStyle=color;g.beginPath();g.moveTo(-1,-.28);g.lineTo(-.52,-.88);g.lineTo(.52,-.88);g.lineTo(1,-.28);g.lineTo(0,1.05);g.closePath();g.fill()
+ g.fillStyle=dark;g.beginPath();g.moveTo(-1,-.28);g.lineTo(-.37,-.28);g.lineTo(0,1.05);g.fill()
+ g.fillStyle=light;g.beginPath();g.moveTo(-.37,-.28);g.lineTo(.42,-.28);g.lineTo(0,1.05);g.fill()
+ g.fillStyle='white';g.beginPath();g.moveTo(-.52,-.88);g.lineTo(.14,-.88);g.lineTo(-.37,-.28);g.fill()
+ g.strokeStyle=light;g.lineWidth=.09;g.beginPath();g.moveTo(-1,-.28);g.lineTo(1,-.28);g.stroke()
+ }else{
+ g.globalCompositeOperation='lighter';halo(g,0,0,2.1,color+'9a');g.fillStyle=light;g.beginPath()
+ for(let p=0;p<8;p++){let r=p%2?.18:1.55;g.lineTo(Math.cos(p*tau/8)*r,Math.sin(p*tau/8)*r)}g.closePath();g.fill()
+ }
+ })
+ }
+ })
+}
 function render(k){
  clearSky();clearTimeout(timer);n=k;done=false;scrollTo(0,0);document.querySelectorAll('.lantern,.fx').forEach(e=>e.remove())
  if(!n){main.innerHTML='<button id="cover" aria-label="С Днём рождения, дорогая моя Леночка! 52 года — 52 причины, почему я тебя люблю и почему ты мой самый лучший друг! Открыть"><span class="coverFrame"><span class="nameLine" aria-hidden="true">дорогая моя Леночка!</span></span></button><small>14 декабря</small>';$('#cover').onclick=()=>{if(on)play();render(1)};return}
@@ -202,7 +241,8 @@ function render(k){
  slot.insertAdjacentHTML('beforeend','<p class="stageText" hidden>Главное, что мы снова рядом. А что показывают — уже не так важно.</p>')
  }
  if(n===7){const winter=new Image();winter.src='8.webp';winter.decode().catch(()=>{});requestAnimationFrame(()=>{if(art.isConnected)makeSnow()})}
- function act(){
+ function act(event){
+ if(n===2)return shine(pic,event)
  if(n===3){
  if(done)return
  done=true;clearTimeout(timer);$('.curtain').classList.add('up')
@@ -238,7 +278,7 @@ function render(k){
  if(n===7){
  pic.insertAdjacentHTML('beforeend','<i class="teaFire"></i>'+[[27,19],[67,31]].map(([x,y])=>'<svg class="vapour" style="left:'+x+'%;top:'+y+'%" viewBox="0 0 100 180"><path d="M37 163 Q15 137 44 112 T32 49"/><path d="M51 165 Q72 139 45 100 T66 40"/><path d="M60 162 Q38 137 64 115 T54 67"/></svg>').join(''))
  }
- if(n!==3&&n!==8)butterflies(innerWidth*.5,art.clientHeight*.82,6)
+ if(n!==2&&n!==3&&n!==8)butterflies(innerWidth*.5,art.clientHeight*.82,6)
  art.onclick=hint.onclick=act
 
  if(n===8)frost(art,hint)
