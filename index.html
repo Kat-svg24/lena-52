@@ -59,6 +59,19 @@ section .message,.say{font:italic clamp(24px,6.6vw,34px)/1.23 Georgia;color:#ffd
 @keyframes steam{0%{transform:translateY(20px)}30%{opacity:.56}70%{opacity:.24}100%{opacity:0;transform:translate(12px,-38px)}}
 @media(max-height:730px){.say{font-size:22px}#letter.open{margin-top:86px}section{padding:34px 16px 18px}}
 
-nav button,#hint,#music{position:relative;z-index:15}#music{position:fixed}nav button{white-space:nowrap}nav span{white-space:nowrap;font-size:11px}@media(max-width:370px){nav{padding-inline:3vw}nav .gold{font-size:13px;width:32vw}}</style>
-<main></main><button id="music" aria-label="Музыка">♫</button><audio id="song" src="music.m4a" preload="auto"></audio><audio id="voice" src="audio.m4a" preload="auto"></audio><dialog><button id="close" aria-label="Закрыть">×</button><section></section></dialog>
-<script src="card.js?v=4"></script></html>
+nav button,#hint,#music{position:relative;z-index:15}#music{position:fixed}nav button{white-space:nowrap}nav span{white-space:nowrap;font-size:11px}@media(max-width:370px){nav{padding-inline:3vw}nav .gold{font-size:13px;width:32vw}}#cover{display:grid;place-items:center;background:none}
+.coverFrame{position:relative;display:block;width:min(100%,calc((100svh - 36px)*.56266));aspect-ratio:880/1564;background:url(0.webp) center/100% 100% no-repeat;container-type:inline-size}
+.nameLine{position:absolute;inset:63.93% 0 auto;height:9.25%;background:linear-gradient(160deg,#050811,#070914 62%,#091023);color:#ffd68b;font:italic 8.15cqw/1 Georgia,serif;white-space:nowrap;display:grid;place-items:center;text-shadow:0 1px 9px #a5642e66}
+.nameLine:before{content:'';position:absolute;bottom:99%;right:9.8%;height:13%;width:4%;background:#070914}
+.nameLine svg{width:96%;height:100%;display:block}
+.stageSlot{display:grid;place-items:center;height:clamp(94px,26vw,122px);flex:none}
+.stageText{font:italic clamp(18px,5.25vw,27px)/1.17 Georgia;color:#ffdfa4;margin:0;padding:0 4vw;max-width:740px;text-wrap:balance;animation:show .65s both}
+#art:disabled{opacity:1;cursor:default}
+#final img{height:auto;aspect-ratio:1}
+#final{animation:none}
+#next:disabled{opacity:.7}
+section .cheers{font-size:32px}
+@media(max-height:700px){.stageSlot{height:82px}.stageText{font-size:18px}}
+</style>
+<main></main><button id="music" aria-label="Музыка">♫</button><audio id="song" src="music.m4a" preload="auto"></audio><dialog><button id="close" aria-label="Закрыть">×</button><section></section></dialog>
+<script src="card.js?v=5"></script></html>

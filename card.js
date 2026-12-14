@@ -1,7 +1,7 @@
-const $=q=>document.querySelector(q),main=$('main'),dlg=$('dialog'),music=$('#music'),song=$('#song'),voice=$('#voice')
-const reasons=["За твоё чувство юмора, которое спасает всегда.","За умение радоваться простым вещам.","За то, что с тобой никогда не скучно.","За лёгкость на подъём и смелые идеи.","За твою мудрость без занудства.","За умение всегда оставаться собой.","За твою внутреннюю силу и стойкость.","За искренность — с тобой не нужно притворяться.","За светлый оптимизм в любой день.","За твою женственность, вкус и шарм.","За понимание с полуслова.","За разговоры, после которых легко на душе.","За умение слушать и слышать.","За поддержку в самый нужный момент.","За наши шутки, понятные только нам.","За то, что можно и хохотать, и молчать.","За годы дружбы, сделавшие нас ближе.","За доверие без страха осуждения.","За искреннюю радость моим успехам.","За честность, сказанную мягко и вовремя.","За твой отменный вкус во всём.","За тепло и уют рядом с тобой.","За умение находить выход из тупика.","За твою улыбку и блеск в глазах.","За талант делать праздник из будней.","За твою заботу о близких.","За умение сказать: «Выдохни, всё решим».","За твою энергию в 52, как в двадцать.","За смелость пробовать новое.","За твоё большое и доброе сердце.","За наши встречи за «чашкой чая».","За моменты, которые вспоминаем со смехом.","За все наши будущие планы и дороги.","За случайные, но самые душевные посиделки.","За готовность поддержать любой хороший кипиш.","За нашу общую копилку смешных историй.","За то, что с тобой время летит незаметно.","За ощущение надёжного плеча рядом.","За то, что ты делаешь мою жизнь ярче.","За пройденные вместе огонь, воду и веселье.","За твою невероятную харизму.","За умение красиво жить и ценить момент.","За интуицию, которая почти не подводит.","За щедрость твоей души.","За то, как ты умеешь вдохновлять.","За твоё спокойствие в нужную минуту.","За твою огромную любовь к жизни.","За то, что с тобой легко дышится.","За неповторимость — такой больше нет.","За то, что цифра 52 тебе очень идёт!","За всё светлое, что ты приносишь в этот мир.","Просто за то, что ты есть в моей жизни, Ленка!"]
-const titles='|Волшебный сад|Твои ценности|Театр на двоих|Книга воспоминаний|Праздник среди будней|Секрет твоей молодости|Та самая чашка чая|Наши приключения|Ты моё солнце|Загадай желание|Просто потому, что ты есть'.split('|')
-const hints='|Коснись пиона|Зажги камни|Раздвинь занавес|Открой книгу|Чокнемся?|Нажми на распылитель|За чашкой чая|Сотри иней|Зажги солнце|Отпусти фонарики|Задуй свечи'.split('|')
+const $=q=>document.querySelector(q),main=$('main'),dlg=$('dialog'),music=$('#music'),song=$('#song')
+const reasons=["За твоё чувство юмора, которое спасает всегда.","За умение радоваться простым вещам.","За то, что с тобой никогда не скучно.","За лёгкость на подъём и смелые идеи.","За твою мудрость без занудства.","За умение всегда оставаться собой.","За твою внутреннюю силу и стойкость.","За искренность — с тобой не нужно притворяться.","За светлый оптимизм в любой день.","За твою женственность, вкус и шарм.","За понимание с полуслова.","За разговоры, после которых легко на душе.","За умение слушать и слышать.","За поддержку в самый нужный момент.","За наши шутки, понятные только нам.","За то, что можно и хохотать, и молчать.","За годы дружбы, сделавшие нас ближе.","За доверие без страха осуждения.","За искреннюю радость моим успехам.","За честность, сказанную мягко и вовремя.","За твой отменный вкус во всём.","За тепло и уют рядом с тобой.","За умение находить выход из тупика.","За твою улыбку и блеск в глазах.","За талант делать праздник из будней.","За твою заботу о близких.","За умение сказать: «Выдохни, всё решим».","За твою энергию в 52, как в двадцать.","За смелость пробовать новое.","За твоё большое и доброе сердце.","За наши встречи, на которых мы забываем про время.","За моменты, которые вспоминаем со смехом.","За все наши будущие планы и дороги.","За случайные, но самые душевные посиделки.","За готовность поддержать любой хороший кипиш.","За нашу общую копилку смешных историй.","За то, что с тобой время летит незаметно.","За ощущение надёжного плеча рядом.","За то, что ты делаешь мою жизнь ярче.","За пройденные вместе огонь, воду и веселье.","За твою невероятную харизму.","За умение красиво жить и ценить момент.","За интуицию, которая почти не подводит.","За щедрость твоей души.","За то, как ты умеешь вдохновлять.","За твоё спокойствие в нужную минуту.","За твою огромную любовь к жизни.","За то, что с тобой легко дышится.","За неповторимость — такой больше нет.","За то, что цифра 52 тебе очень идёт!","За всё светлое, что ты приносишь в этот мир.","Просто за то, что ты есть в моей жизни, Ленка!"]
+const titles='|Волшебный сад|Твои ценности|Театр на двоих|Книга воспоминаний|Праздник среди будней|Секрет твоей молодости|Наши встречи|Наши приключения|Ты моё солнце|Загадай желание|Просто потому, что ты есть'.split('|')
+const hints='|Коснись пиона|Добавь блеска ✨|Раздвинь занавес|Открой книгу|Чокнемся?|Нажми на распылитель|Поднять бокалы|Сотри иней|Зажги солнце|Отпусти фонарики|Задуй свечи'.split('|')
 let n=0,on=true,timer,done=false,chime
 function status(playing){
  music.classList.toggle('off',!playing)
@@ -19,9 +19,7 @@ song.onplaying=()=>status(true)
 song.onpause=()=>status(false)
 song.onended=()=>{on=false;status(false)}
 music.onclick=()=>{if(song.paused)play();else{on=false;song.pause()}}
-let resume=false
-voice.onplay=()=>{resume=!song.paused;if(resume)song.pause()}
-voice.onpause=()=>{if(resume&&on)play();resume=false}
+
 function clink(){
  const glasses=document.querySelectorAll('.flute')
  if(!glasses.length||glasses[0].getAnimations().length)return
@@ -50,12 +48,27 @@ function lanterns(){
  el.animate([{transform:'translateY(0)',opacity:0},{opacity:1,offset:.12},{transform:'translate('+((Math.random()-.5)*95)+'px,-120dvh) scale(.88)',opacity:.84}],{fill:'both',duration:8000+Math.random()*2100,delay:i*310}).onfinish=()=>el.remove()
  }
 }
+let snowTile
+function makeSnow(){
+ if(snowTile)return snowTile
+ snowTile=document.createElement('canvas');snowTile.width=snowTile.height=400
+ let ctx=snowTile.getContext('2d')
+ ctx.fillStyle='#cee7ffe0';ctx.fillRect(0,0,400,400);ctx.fillStyle='#fff'
+ for(let i=0;i<600;i++){
+ ctx.globalAlpha=.12+Math.random()*.5
+ ctx.beginPath();ctx.arc(Math.random()*400,Math.random()*400,.4+Math.random()*1.7,0,Math.PI*2);ctx.fill()
+ }
+ for(let sz of [11,18,26,34]){
+ ctx.font=sz+'px serif'
+ for(let j=0;j<14;j++){ctx.globalAlpha=.18+Math.random()*.4;ctx.fillText('❄',Math.random()*(400-sz),sz+Math.random()*(400-sz))}
+ }
+ return snowTile
+}
 function frost(art,hint){
  const c=document.createElement('canvas');c.className='frost';art.append(c)
- let w=c.width=800,h=c.height=Math.round(w*art.clientHeight/art.clientWidth),g=c.getContext('2d'),last=null,drag=false
- g.fillStyle='#cee7ffe0';g.fillRect(0,0,w,h)
- for(let j=0;j<3200;j++){let x=Math.random()*w,y=Math.random()*h;g.fillStyle='rgba(255,255,255,'+Math.random()*.55+')';g.font=(Math.random()*34+7)+'px serif';g.fillText(j%9?'·':'❄',x,y)}
- g.globalCompositeOperation='destination-out'
+ let w=c.width=800,h=c.height=Math.round(w*art.clientHeight/art.clientWidth),g=c.getContext('2d',{willReadFrequently:true}),last=null,drag=false
+ g.fillStyle=g.createPattern(makeSnow(),'repeat');g.fillRect(0,0,w,h)
+  g.globalCompositeOperation='destination-out'
  function wipe(e){
  let r=c.getBoundingClientRect(),x=(e.clientX-r.left)*w/r.width,y=(e.clientY-r.top)*h/r.height
  g.beginPath();g.lineWidth=140;g.lineCap='round';g.moveTo(...(last||[x,y]));g.lineTo(x+.1,y);g.stroke();last=[x,y]
@@ -66,16 +79,18 @@ function frost(art,hint){
  c.onclick=e=>e.stopPropagation()
 }
 $('#close').onclick=()=>dlg.close()
-dlg.onclose=()=>{clearSky();voice.pause();voice.currentTime=0}
+dlg.onclose=clearSky
 function popup(title,body,book=false,tea=false){
  clearSky()
- $('section').innerHTML=(tea?'<div class="toast"></div>':'')+'<p class="'+(tea?'':'message')+'">'+body+'</p>'+(book?'<button id="letter" aria-label="Открыть письмо"><b>♥</b></button><p id="note">Леночка, кое-что я хочу сказать тебе лично…</p><button class="gold" id="listen">Открой письмо</button><br><button style="margin-top:20px" onclick="dlg.close()">Вернуться к книге</button>':'<button class="gold" onclick="dlg.close()">Вернуться</button>')
+ $('section').innerHTML=(tea?'<div class="toast"></div>':'')+'<p class="'+(tea?'message cheers':'message')+'">'+body+'</p>'+(book?'<button id="letter" aria-label="Открыть письмо"><b>♥</b></button><p id="note">Леночка, это тебе…</p><button class="gold" id="listen">Открой письмо</button><br><button style="margin-top:20px" onclick="dlg.close()">Вернуться к книге</button>':'<button class="gold" onclick="dlg.close()">Вернуться</button>')
  dlg.showModal()
  if(book){
  const btn=$('#listen'),letter=$('#letter')
- btn.onclick=letter.onclick=()=>{if(!voice.paused){voice.pause();btn.textContent='Продолжить';return}
- letter.classList.add('open');clearSky();setTimeout(()=>{if(dlg.open&&letter.isConnected)hearts(letter)},530);voice.play().then(()=>btn.textContent='Пауза').catch(()=>btn.textContent='Попробовать ещё раз')}
- voice.onended=()=>{btn.textContent='Послушать ещё раз';$('#note').textContent='Как же мне повезло, что однажды мы встретились…'}
+ btn.onclick=letter.onclick=()=>{
+ letter.classList.add('open');clearSky();btn.textContent='Ещё раз'
+ $('#note').textContent='Как же мне повезло, что однажды мы встретились…'
+ clearTimeout(timer);timer=setTimeout(()=>{if(dlg.open&&letter.isConnected)hearts(letter)},530)
+ }
  }}
 const R=Math.random, tau=2*Math.PI
 let painters=[],frame=0,scene=0
@@ -176,17 +191,22 @@ function burst(el,type,x=.5,y=.52){
  }}
 function render(k){
  clearSky();clearTimeout(timer);n=k;done=false;scrollTo(0,0);document.querySelectorAll('.lantern,.fx').forEach(e=>e.remove())
- if(!n){main.innerHTML='<button id="cover" aria-label="С Днём рождения, дорогая моя! 52 года — 52 причины, почему я тебя люблю и почему ты мой самый лучший друг! Открыть"></button><small>14 декабря</small>';$('#cover').onclick=()=>{if(on)play();render(1)};return}
- if(n===12){main.innerHTML='<div id="final"><img src="friends.webp" alt="Две Ленки"><h1>С твоим днём, Леночка!</h1><p>В мире столько разных имён… А мне повезло встретить ещё одну Лену. И как же здорово, что это оказалась именно ты!</p>Будь счастлива!<i>С любовью, твоя Ёнечка</i><button class="gold" id="again">Сначала</button></div>';$('#again').onclick=()=>{song.pause();song.currentTime=0;render(0)};burst($('#final'),'fly');return}
+ if(!n){main.innerHTML='<button id="cover" aria-label="С Днём рождения, дорогая моя Леночка! 52 года — 52 причины, почему я тебя люблю и почему ты мой самый лучший друг! Открыть"><span class="coverFrame"><span class="nameLine" aria-hidden="true">дорогая моя Леночка!</span></span></button><small>14 декабря</small>';$('#cover').onclick=()=>{if(on)play();render(1)};return}
+ if(n===11){const portrait=new Image();portrait.src='friends.webp';portrait.decode().catch(()=>{})}
+ if(n===12){main.innerHTML='<div id="final"><img src="friends.webp" width="1254" height="1254" alt=""><h1>С твоим днём, Леночка!</h1><p>В мире столько разных имён… А мне повезло встретить ещё одну Лену. И как же здорово, что это оказалась именно ты!</p>Будь счастлива!<i>С любовью, твоя Ёнечка</i><button class="gold" id="again">Сначала</button></div>';$('#again').onclick=()=>{song.pause();song.currentTime=0;render(0)};burst($('#final'),'fly');return}
  let start=(n-1)*5,bg=n===3?'repeating-linear-gradient(90deg,#010718,#163051 6%,#061023 10%)':'url(s'+n+'.webp)'
  main.innerHTML='<button id="art" aria-label="'+hints[n]+'"><span class="side" style="background-image:'+bg+'"></span><span class="side right" style="background-image:'+bg+'"></span><span id="photo" style="background-image:url('+n+'.webp)">'+(n===9?'<i class="sun"></i>':n===11?[34,50.5,67].map(x=>'<i class="fire" style="left:'+x+'%"></i>').join(''):'')+'</span>'+(n===3?'<span class="curtain"><i></i><i></i></span>':n===8?'':'')+'</button><button id="hint">'+hints[n]+'</button><h1>'+titles[n]+'</h1><ol>'+reasons.slice(start,start+5).map((s,i)=>'<li style="animation-delay:'+i*.085+'s"><em>'+(start+i+1)+'</em>'+s+'</li>').join('')+'</ol><nav><button id="prev" class="gold">‹ Назад</button><span>'+Math.min(52,start+5)+' из 52</span><button class="gold" id="next">'+(n===11?'Задуй свечи':'Дальше ›')+'</button></nav>'
  const art=$('#art'),pic=$('#photo'),hint=$('#hint')
+ if(n===3){
+ const slot=document.createElement('div');slot.className='stageSlot';hint.before(slot);slot.append(hint)
+ slot.insertAdjacentHTML('beforeend','<p class="stageText" hidden>Главное, что мы снова рядом. А что показывают — уже не так важно.</p>')
+ }
+ if(n===7){const winter=new Image();winter.src='8.webp';winter.decode().catch(()=>{});requestAnimationFrame(()=>{if(art.isConnected)makeSnow()})}
  function act(){
  if(n===3){
  if(done)return
  done=true;clearTimeout(timer);$('.curtain').classList.add('up')
- hint.hidden=true
- hint.insertAdjacentHTML('afterend','<p class="say">Главное, что мы снова рядом. А что показывают — уже не так важно.</p>')
+ hint.hidden=true;$('.stageText').hidden=false;art.disabled=true
  setTimeout(()=>{if(art.isConnected){butterflies(innerWidth/2,art.clientHeight*.8,14);fireworks(innerWidth*.2,art.clientHeight*.23,85,0,1);fireworks(innerWidth*.8,art.clientHeight*.25,84,310,2)}},940)
  return
  }
@@ -197,7 +217,7 @@ function render(k){
  done=true;burst(pic,'mist',.49,.082)
  timer=setTimeout(()=>{done=false;popup('','Ты всегда прекрасна, молода и полна идей. С тобой даже обычный вторник может стать приключением!')},1550);return
  }
- if(n===7){popup('','Леночка, мы же договаривались просто попить чаю…<br>За нас, за двух Ленок!',false,true);return}
+ if(n===7){popup('','За нас!',false,true);return}
  if(n===8){
  if(done)return
  done=true;$('.frost').remove();hint.hidden=true
@@ -210,8 +230,8 @@ function render(k){
  }
  if(n===10)return lanterns()
  if(n===11){
- if(!done){$('#mic')?.remove();document.querySelectorAll('.fire').forEach(e=>e.remove());for(let x of [.34,.505,.67])burst(pic,'smoke',x,.115)}
- done=true;hint.textContent='Ещё салют';$('#next').textContent='Открыть фото';burst(pic,'party');return
+ if(!done){document.querySelectorAll('.fire').forEach(e=>e.remove());for(let x of [.34,.505,.67])burst(pic,'smoke',x,.115)}
+ if(!done){const btn=$('#next');btn.disabled=true;setTimeout(()=>{btn.disabled=false},1250)}done=true;hint.textContent='Ещё салют';$('#next').textContent='Открыть фото';burst(pic,'party');return
  }
  burst(pic,n===1?'petal':'spark',.5,.24)
  }
@@ -219,25 +239,8 @@ function render(k){
  pic.insertAdjacentHTML('beforeend','<i class="teaFire"></i>'+[[27,19],[67,31]].map(([x,y])=>'<svg class="vapour" style="left:'+x+'%;top:'+y+'%" viewBox="0 0 100 180"><path d="M37 163 Q15 137 44 112 T32 49"/><path d="M51 165 Q72 139 45 100 T66 40"/><path d="M60 162 Q38 137 64 115 T54 67"/></svg>').join(''))
  }
  if(n!==3&&n!==8)butterflies(innerWidth*.5,art.clientHeight*.82,6)
- if(n===11 && navigator.mediaDevices?.getUserMedia){
- let mic=document.createElement('button');mic.id='mic';mic.textContent='Задуть дыханием';hint.after(mic)
- mic.onclick=async()=>{
- let stream,ac
- try{mic.disabled=true;ac=new AudioContext();await ac.resume();stream=await navigator.mediaDevices.getUserMedia({audio:true})
- const analyser=ac.createAnalyser();ac.createMediaStreamSource(stream).connect(analyser);let data=new Uint8Array(1024)
- mic.textContent='Подуй на микрофон…'
- let count=0
- for(let i=0;i<140 && mic.isConnected;i++){
- await new Promise(resolve=>setTimeout(resolve,55));analyser.getByteTimeDomainData(data)
- count=data.reduce((sum,v)=>sum+(v-128)**2,0)/data.length>65?count+1:0
- if(count>=3&&mic.isConnected){act();break}
- }
- mic.textContent='Попробовать ещё раз'
- }catch{mic.textContent='Коснись торта, чтобы задуть';mic.onclick=act}
- finally{stream?.getTracks().forEach(t=>t.stop());ac?.close();mic.disabled=false}
- }}
  art.onclick=hint.onclick=act
- if(n===3)timer=setTimeout(act,3600)
+
  if(n===8)frost(art,hint)
  if(n===5)flutes(pic)
  $('#prev').onclick=()=>render(n-1);$('#next').onclick=()=>n===11&&!done?act():render(n+1)
